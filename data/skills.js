@@ -1,52 +1,42 @@
 export const skills = [
   {
     title: "Programming Languages",
-    desc: "Languages used for problem-solving and software development.",
+    desc: "Python is my primary language for problem-solving, backend development, and machine learning.",
     items: ["Python", "Java", "JavaScript", "C"],
   },
   {
-    title: "Frontend Development",
-    desc: "Building responsive, component-based web and mobile interfaces.",
-    items: ["React.js", "Next.js", "HTML", "CSS", "Bootstrap", "React Native"],
-  },
-  {
     title: "Backend Development",
-    desc: "Server-side development, API design, and application services.",
-    items: ["Node.js", "Express.js", "FastAPI"],
+    desc: "Building APIs, application services, and server-side workflows.",
+    items: ["FastAPI", "Node.js", "Express.js", "REST APIs"],
   },
   {
-    title: "Databases & Core Tools",
-    desc: "Data storage, version control, and application integrations.",
-    items: ["MongoDB", "MySQL", "PostgreSQL", "Git", "GitHub", "Firebase"],
+    title: "Frontend Development",
+    desc: "Developing responsive web and mobile application interfaces.",
+    items: ["React.js", "Next.js", "React Native", "HTML", "CSS", "Bootstrap"],
   },
   {
-    title: "Machine Learning",
-    desc: "Supervised learning, dimensionality reduction, and model evaluation.",
-    items: ["Linear Regression", "Logistic Regression", "Decision Trees", "Random Forest", "KNN", "Naive Bayes", "SVM", "PCA", "Classification", "Regression", "XGBoost", "Model Evaluation"],
+    title: "Databases & Developer Tools",
+    desc: "Working with relational and document databases, version control, and development tools.",
+    items: ["PostgreSQL", "MongoDB", "MySQL", "Firebase", "Git", "GitHub", "VS Code"],
   },
   {
-    title: "Deep Learning",
-    desc: "Neural-network fundamentals, training, and sequence/image models.",
-    items: ["Perceptron", "ANN", "Backpropagation", "Gradient Descent", "CNN", "RNN", "Activation Functions", "Neural Network Training"],
-  },
-  {
-    title: "Generative AI",
-    desc: "Retrieval-based systems and practical LLM application concepts.",
-    items: ["RAG", "Vector Search", "Semantic Search", "Prompt Engineering", "LLM Applications", "Multimodal AI"],
-  },
-  {
-    title: "Data Science",
-    desc: "Exploratory analysis, preprocessing, and feature preparation.",
-    items: ["Pandas", "NumPy", "Matplotlib", "Scikit-Learn", "EDA", "Feature Engineering"],
-  },
-  {
-    title: "System Design",
-    desc: "Foundations for designing scalable and reliable software systems.",
-    items: ["Scalability", "Load Balancing", "Caching", "CDN", "Stateless Architecture", "Database Replication", "High-Level Design"],
+    title: "Machine Learning & Data",
+    desc: "Data preparation, predictive modelling, and model evaluation.",
+    items: ["Scikit-learn", "XGBoost", "Pandas", "NumPy", "Matplotlib", "EDA", "Feature Engineering", "Model Evaluation"],
   },
   {
     title: "Core Computer Science",
-    desc: "Fundamentals that support problem-solving and engineering decisions.",
-    items: ["DSA", "OOP", "DBMS"],
+    desc: "Core concepts used in software development and problem-solving.",
+    items: ["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Computer Organization & Architecture", "Software Engineering"],
+  },
+  {
+    title: "System Design Foundations",
+    desc: "Fundamentals for designing scalable and reliable applications.",
+    items: ["Scalability", "Load Balancing", "Caching", "CDN", "Stateless Architecture", "Database Replication", "Rate Limiting"],
+  },
+  {
+    title: "Currently Learning",
+    desc: "Actively building deeper understanding through study and hands-on projects.",
+    items: ["Deep Learning", "LLM Fundamentals", "Generative AI", "Prompt Engineering", "Embeddings", "RAG Evaluation", "AI Agents"],
   },
 ];
