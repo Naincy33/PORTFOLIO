@@ -88,7 +88,7 @@ export default function Home() {
         <div className="work-grid">
           {projects.map((project, index) => (
             <article className="work-card" key={project.title}>
-              <div className="work-image">
+              <div className="work-image" style={{ aspectRatio: project.imageAspectRatio || "16 / 9" }}>
                 <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 700px) 90vw, 45vw" />
                 <span className="work-number">0{index + 1}</span>
                 <span className="work-status">{project.status}</span>
