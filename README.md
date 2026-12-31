@@ -1,39 +1,36 @@
 # Naincy — Developer Portfolio
 
-Personal portfolio built with **Next.js** to showcase projects, technical skills, internship experience, education, and achievements.
+Personal portfolio built with **Next.js** to showcase selected projects, technical skills, experience, education, and achievements.
 
 ## Profile
 
-B.Tech Computer Science & Engineering student at B.M.S. College of Engineering, Bengaluru (2024–2028). Focus areas: Machine Learning, Generative AI, and Full-Stack Development.
+B.Tech Computer Science & Engineering student at B.M.S. College of Engineering, Bengaluru (2024–2028).
 
 - CGPA: 9.24 / 10
 - Machine Learning & AI Virtual Intern, CloudCredits Technologies (May–August 2026)
 - 400+ LeetCode problems solved
 - 200+ day coding streak
 
-## Projects
+## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| HASTKATHA | AI-powered ecosystem for Indian traditional crafts, with multimodal listing generation, price intelligence, RAG discovery, and heritage assistant | Next.js, FastAPI, PostgreSQL, XGBoost, Sentence Transformers, ChromaDB |
-| FailSafe-AI | Local AI-agent safety testing with adversarial scenarios, sandboxed mock tools, tracing, audits, and prompt patch validation | React, TypeScript, FastAPI, Python, LLM |
-| MeetMind AI | RAG-powered meeting assistant for contextual Q&A over meeting documents | RAG, Semantic Retrieval, LLM |
-| InnoVest | Startup idea investment platform with authentication, portfolio tracking, leaderboard, and virtual coins | React Native, Firebase |
-| Next Word Prediction | Contextual next-word prediction using NLP preprocessing and sequence modeling | Python, NLP, Deep Learning |
-| SubNexus | Subscription management platform with an ML churn-prediction module | FastAPI, Python, Machine Learning |
+| Project | Overview | Source | Live demo |
+|---|---|---|---|
+| **HASTKATHA** | AI-enabled marketplace for Indian traditional crafts, with multimodal listing generation, ML-based price intelligence, and ODOP-grounded craft discovery. | [GitHub](https://github.com/Naincy33/HASTKATHA) | [Live](https://hastkatha-nu.vercel.app/) |
+| **FailSafe-AI** | Local AI-agent safety testing with adversarial scenarios, sandboxed mock tools, execution tracing, GuardTrail audits, multi-turn attack chains, and prompt-patch validation. | [GitHub](https://github.com/Naincy33/FAIL_SAFE_AI) | [Live](https://fail-safe-ai.vercel.app/) |
+| **AURA — AI Research Assistant** | PDF research assistant with Gemini-powered Q&A, hybrid vector/BM25 retrieval, RRF, optional cross-encoder reranking, claim-level evidence checks, retrieval analytics, and Research Studio. | [GitHub](https://github.com/Naincy33/project-aura) | [Live](https://aura-frontend-m67i.onrender.com/) |
+| **MeetMind AI** | Converts YouTube videos and recordings into searchable knowledge using Whisper transcription, Mistral summaries, transcript-based RAG, and downloadable PDF reports. | [GitHub](https://github.com/Naincy33/MeetMind-AI) | [Live](https://meetmind-ai-5xx5vbyun48aaykw7husyy.streamlit.app/) |
+| **InnoVest** | Mobile startup-idea investment platform with idea discovery, virtual coin allocation, trending rankings, user portfolios, and AI-assisted idea analysis. | [GitHub](https://github.com/Naincy33/INNOVEST) | — |
 
 ## Technical Skills
 
-- **Languages:** Python, Java, JavaScript, C
+- **Primary language:** Python
+- **Other languages:** Java, C, JavaScript
 - **Frontend:** React.js, Next.js, HTML, CSS, Bootstrap, React Native
-- **Backend:** Node.js, Express.js, FastAPI
-- **Databases & Core Tools:** MongoDB, MySQL, PostgreSQL, Git, GitHub, Firebase
-- **Machine Learning:** Linear Regression, Logistic Regression, Decision Trees, Random Forest, KNN, Naive Bayes, SVM, PCA, Classification, Regression, XGBoost, Model Evaluation
-- **Deep Learning:** Perceptron, ANN, Backpropagation, Gradient Descent, CNN, RNN, Activation Functions, Neural Network Training
-- **Generative AI:** RAG, Vector Search, Semantic Search, Prompt Engineering, LLM Applications, Multimodal AI
-- **Data Science:** Pandas, NumPy, Matplotlib, Scikit-Learn, EDA, Feature Engineering
-- **System Design:** Scalability, Load Balancing, Caching, CDN, Stateless Architecture, Database Replication, High-Level Design
-- **Core CS:** DSA, OOP, DBMS
+- **Backend:** FastAPI, Node.js, Express.js
+- **Databases & tools:** PostgreSQL, MongoDB, MySQL, Firebase, Git, GitHub
+- **Machine learning & data:** Scikit-learn, XGBoost, Pandas, NumPy, Matplotlib, EDA, feature engineering, model evaluation
+- **Core CS:** DSA, OOP, DBMS, Operating Systems, Computer Networks
+- **Currently learning:** Deep Learning, LLMs, and Generative AI
 
 ## Experience
 
@@ -55,10 +52,12 @@ May 2026 – August 2026
 
 ## Run Locally
 
-    git clone https://github.com/Naincy33/PORTFOLIO.git
-    cd PORTFOLIO
-    npm install
-    npm run dev
+```bash
+git clone https://github.com/Naincy33/PORTFOLIO.git
+cd PORTFOLIO
+npm install
+npm run dev
+```
 
 Open http://localhost:3000.
 
