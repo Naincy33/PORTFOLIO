@@ -38,7 +38,7 @@ export const projects = [
     status: "PROJECT",
     desc: "Converts YouTube videos and audio/video recordings into searchable knowledge using Whisper transcription and Mistral-powered summaries. Includes transcript-based question answering with LangChain, Hugging Face embeddings, ChromaDB, and downloadable PDF reports.",
     image: "/meetmind.webp",
-    imageAspectRatio: "1114 / 892",
+    imageAspectRatio: "2048 / 1170",
     stack: ["Python", "Streamlit", "Whisper", "Mistral AI", "LangChain", "ChromaDB", "Hugging Face"],
     github: "https://github.com/Naincy33/MeetMind-AI",
     demo: "https://meetmind-ai-5xx5vbyun48aaykw7husyy.streamlit.app/",
