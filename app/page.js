@@ -83,13 +83,13 @@ export default function Home() {
       <section className="work-section section-wrap" id="projects">
         <div className="section-heading">
           <div><div className="section-index">02 / SELECTED WORK</div><h2>Things I&apos;ve <span>built.</span></h2></div>
-          <p>A mix of full-stack products, machine learning experiments, and ideas I&apos;m actively shaping.</p>
+          <p>A selection of full-stack products, AI applications, and mobile experiences.</p>
         </div>
         <div className="work-grid">
           {projects.map((project, index) => (
             <article className="work-card" key={project.title}>
               <div className="work-image">
-                <Image src={project.image} alt={project.title} fill sizes="(max-width: 700px) 90vw, 45vw" />
+                <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 700px) 90vw, 45vw" />
                 <span className="work-number">0{index + 1}</span>
                 <span className="work-status">{project.status}</span>
               </div>
@@ -98,7 +98,16 @@ export default function Home() {
                 <p>{project.desc}</p>
                 <div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
                 <div className="work-links">
-                  {project.github ? <a href={project.github} target="_blank" rel="noreferrer">View source <span>↗</span></a> : <span className="private-note">Project details available on request</span>}
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      View source <span>↗</span>
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a href={project.demo} target="_blank" rel="noreferrer">
+                      Live demo <span>↗</span>
+                    </a>
+                  )}
                 </div>
               </div>
             </article>
